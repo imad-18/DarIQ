@@ -6,7 +6,7 @@
 [![Groq](https://img.shields.io/badge/LLM-Groq-F55036)](https://groq.com/)
 [![License](https://img.shields.io/badge/license-not--specified-lightgrey)](#license)
 
-A cloud-native retrieval-augmented generation assistant for exploring Moroccan residential property listings alongside official Q1 2026 real estate market reporting. The design targets zero-cost operation within provider free-tier quotas; availability and limits depend on current provider plans.
+A cloud-native retrieval-augmented generation assistant for exploring Moroccan residential property listings alongside official Q1 2026 real estate market reporting.
 
 ## Overview & Key Features
 
@@ -64,6 +64,23 @@ The cleaning and filtering sequence in `src/csv_processor.py` is:
 Counts are dataset snapshots and may change if the upstream Kaggle data changes.
 
 ## Demo & Screenshots
+
+<!-- <div align="center">
+
+| |  |
+|--------|---------|
+| <img width="1827" height="908" alt="Capture d’écran (786)" src="https://github.com/user-attachments/assets/c2431c1b-9639-43b1-8ec1-838783161f3f" /> | <img width="1813" height="862" alt="Capture d’écran (789)" src="https://github.com/user-attachments/assets/59329723-f76d-4ad7-8416-eae9ae5ce951" /> |
+
+</div> -->
+
+<img width="1827" height="908" alt="Capture d’écran (786)" src="https://github.com/user-attachments/assets/c2431c1b-9639-43b1-8ec1-838783161f3f" />
+
+<img width="1823" height="848" alt="Capture d’écran (787)" src="https://github.com/user-attachments/assets/48496b2e-13f5-44ed-b9be-5bd8cc4e3ea3" />
+
+<img width="1825" height="786" alt="Capture d’écran (792)" src="https://github.com/user-attachments/assets/a73d741f-ec18-4450-a0a0-91fe80bf3b06" />
+
+
+
 
 <!-- Add the main application screenshot at assets/demo-main.png -->
 
