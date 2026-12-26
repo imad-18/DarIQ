@@ -8,6 +8,14 @@
 
 A cloud-native retrieval-augmented generation assistant for exploring Moroccan residential property listings alongside official Q1 2026 real estate market reporting.
 
+<div align="center">
+
+|   |
+|---------|
+| <img width="1344" height="756" alt="pdf-rag-assistant" src="https://github.com/user-attachments/assets/60780cc2-8cc3-426a-a194-455708270901" /> |
+
+</div>
+
 ## Overview & Key Features
 
 The assistant combines two complementary sources:
@@ -72,6 +80,10 @@ Counts are dataset snapshots and may change if the upstream Kaggle data changes.
 | <img width="1827" height="908" alt="Capture d’écran (786)" src="https://github.com/user-attachments/assets/c2431c1b-9639-43b1-8ec1-838783161f3f" /> | <img width="1813" height="862" alt="Capture d’écran (789)" src="https://github.com/user-attachments/assets/59329723-f76d-4ad7-8416-eae9ae5ce951" /> |
 
 </div> -->
+
+<img width="1509" height="200" alt="Capture d’écran (776&#39;)" src="https://github.com/user-attachments/assets/0dcbc183-7191-45d5-a4d3-1fc0e9fcebcd" />
+
+<img width="1482" height="497" alt="Capture d’écran (782&#39;)" src="https://github.com/user-attachments/assets/c7930edc-8665-4b92-ac75-1da74b316b88" />
 
 <img width="1827" height="908" alt="Capture d’écran (786)" src="https://github.com/user-attachments/assets/c2431c1b-9639-43b1-8ec1-838783161f3f" />
 
